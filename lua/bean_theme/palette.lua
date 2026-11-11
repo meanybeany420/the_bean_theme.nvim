@@ -25,7 +25,7 @@ return {
 	green = "#38433a",
 	blue = "#5c6569",
 	pink = "#7a6d81",
-	purple = "#35263f",
+	purple = "#594669",
 
 	-- diagnostics
 	error = "#460f15",

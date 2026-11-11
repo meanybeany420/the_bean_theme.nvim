@@ -22,7 +22,9 @@ The bean theme has pastel like muddy and earthy undertones which create this dim
 ---
 
 ## install
-Lazy.nvim:
+
+With lazy.nvim already set up to import `lua/plugins`, save this as `~/.config/nvim/lua/plugins/bean-theme.lua`:
+
 ```lua
 return {
   {
@@ -35,9 +37,19 @@ return {
   },
 }
 ```
-### local deployment
-```lua
+Run `:Lazy sync`, then restart Neovim.
 
+### local development
+
+To work on the theme locally, clone it first:
+
+```sh
+git clone https://github.com/meanybeany420/the_bean_theme.nvim.git ~/bean.nvim
+```
+
+Use this instead of the config above. Change `dir` if you cloned it somewhere else.
+
+```lua
 return {
   {
     dir = vim.fn.expand("~/bean.nvim"),
