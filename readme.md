@@ -37,7 +37,7 @@ return {
   },
 }
 ```
-Run `:Lazy sync`, then restart Neovim.
+Run `:Lazy sync`, then restart Neovim. Use `vim.cmd.colorscheme("bean_refined")` instead for the higher-contrast variant.
 
 ### local development
 
